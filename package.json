@@ -1,0 +1,41 @@
+{
+  "name": "nodejs-log-viewer",
+  "version": "1.0.0",
+  "description": "Visualizador de logs em tempo real com autenticação HTTP Basic para aplicações Node.js",
+  "main": "server.js",
+  "bin": {
+    "log-viewer": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --log ./app.log",
+    "test": "node server.js --port 8023 --log ./test.log --user test --pass test"
+  },
+  "keywords": [
+    "log",
+    "viewer",
+    "monitor",
+    "real-time",
+    "sse",
+    "server-sent-events",
+    "debug",
+    "logging",
+    "tail",
+    "nodejs"
+  ],
+  "author": "Seu Nome <seu@email.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/nodejs-log-viewer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seu-usuario/nodejs-log-viewer/issues"
+  },
+  "homepage": "https://github.com/seu-usuario/nodejs-log-viewer#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
